@@ -1,0 +1,18 @@
+
+body {
+      background-image: url('https://images.pexels.com/photos/12498801/pexels-photo-12498801.jpeg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: white;
+    }
+h1{
+      text-align: center;
+    }
+h2{
+      text-align: center;
+    }
+p{
+  text-align: center;
+}    

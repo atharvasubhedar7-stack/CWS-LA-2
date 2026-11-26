@@ -1,0 +1,15 @@
+body {
+  background-color: #000000; 
+  background-image: url('https://wallpaperaccess.com/full/1771174.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: white;
+  margin: 0;
+  padding: 40px;
+}
+
+h1, h2, h3, p, ul, ol {
+  max-width: 50%;
+}
